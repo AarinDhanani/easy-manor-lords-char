@@ -194,7 +194,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Manor Lords · Updated 2026-12-07 · Shared under the MIT License*
+*Manor Lords · Updated 2026-12-08 · Shared under the MIT License*
 
 
-Updated 2026-12-07.
+Updated 2026-12-08.
